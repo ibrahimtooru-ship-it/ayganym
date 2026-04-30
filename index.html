@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Айганым | Личная страница</title>
+    <style>
+        :root {
+            --primary: #8e7cc3; /* Лавандовый */
+            --secondary: #f4f4f9;
+            --text: #333;
+            --accent: #ffd1dc; /* Розовый акцент */
+        }
+        body {
+            font-family: 'Helvetica Neue', Arial, sans-serif;
+            background-color: var(--secondary);
+            color: var(--text);
+            margin: 0;
+            line-height: 1.6;
+        }
+        .header {
+            background: white;
+            padding: 50px 20px;
+            text-align: center;
+            border-bottom: 5px solid var(--primary);
+        }
+        .profile-img {
+            width: 180px;
+            height: 180px;
+            border-radius: 50%;
+            border: 4px solid var(--primary);
+            padding: 5px;
+            object-fit: cover;
+        }
+        .container {
+            max-width: 800px;
+            margin: 30px auto;
+            padding: 0 20px;
+        }
+        section {
+            background: white;
+            padding: 30px;
+            border-radius: 15px;
+            margin-bottom: 25px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+        }
+        h1 { margin: 10px 0; color: var(--primary); letter-spacing: 1px; }
+        h2 { color: var(--primary); border-bottom: 2px solid var(--accent); display: inline-block; }
+        
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 20px 0;
+        }
+        td, th {
+            padding: 12px;
+            border-bottom: 1px solid #eee;
+            text-align: left;
+        }
+        th { color: var(--primary); }
+
+        .activity-list {
+            list-style: none;
+            padding: 0;
+        }
+        .activity-item {
+            background: var(--secondary);
+            margin: 10px 0;
+            padding: 15px;
+            border-radius: 10px;
+            border-left: 5px solid var(--primary);
+        }
+
+        .social-links {
+            text-align: center;
+            margin-top: 20px;
+        }
+        .btn {
+            display: inline-block;
+            background: var(--primary);
+            color: white;
+            padding: 10px 25px;
+            border-radius: 25px;
+            text-decoration: none;
+            margin: 5px;
+            transition: 0.3s;
+        }
+        .btn:hover { background: #7665a5; transform: translateY(-2px); }
+        
+        footer { text-align: center; padding: 20px; font-size: 0.9em; color: #888; }
+    </style>
+</head>
+<body>
+
+<div class="header">
+    <img src="https://i.ibb.co.com/fVqFgQX8/Whats-App-Image-2026-04-30-at-10-58-38.jpg"  class="profile-img">
+    <h1>Айганым</h1>
+    <p>Студентка 1 курса | Экономика и менеджмент | UIB</p>
+</div>
+
+<div class="container">
+    <section id="about">
+        <h2>Обо мне</h2>
+        <p>Я студентка 1 курса образовательной программы <b>«Экономика и менеджмент»</b> в Университете Международного Бизнеса (UIB). Проживаю в прекрасном городе <b>Алматы</b>. Моя цель — стать квалифицированным специалистом и внести вклад в развитие экономики нашей страны.</p>
+        
+        <table>
+            <tr>
+                <th>Параметр</th>
+                <th>Данные</th>
+            </tr>
+            <tr>
+                <td>Возраст</td>
+                <td>19 лет</td>
+            </tr>
+            <tr>
+                <td>Город</td>
+                <td>Алматы</td>
+            </tr>
+            <tr>
+                <td>Специальность</td>
+                <td>Экономика и менеджмент</td>
+            </tr>
+        </table>
+    </section>
+
+    <section id="activities">
+        <h2>Общественная деятельность</h2>
+        <p>Я принимаю активное участие в студенческой жизни университета:</p>
+        <div class="activity-list">
+            <div class="activity-item">
+                <strong>UIB Team:</strong> Ранее была активной участницей агитационной команды, представляя университет.
+            </div>
+            <div class="activity-item">
+                <strong>Палата Парламента:</strong> В данный момент состою в палате парламента президента UIB, участвуя в принятии важных решений.
+            </div>
+        </div>
+    </section>
+
+    <section id="hobbies">
+        <h2>Творчество и интересы</h2>
+        <p>Помимо учебы и активизма, я нахожу время для самовыражения и отдыха:</p>
+        <ul>
+            <li><b>Рисование:</b> Помогает мне визуализировать идеи и отдыхать от рутины.</li>
+            <li><b>Чтение книг:</b> Постоянно расширяю свой кругозор через классическую и деловую литературу.</li>
+            <li><b>Эстетика:</b> Люблю создавать красивый контент и вдохновляться архитектурой Алматы.</li>
+        </ul>
+    </section>
+
+    <div class="social-links">
+        <h2>Мои социальные сети</h2>
+        <a href="https://www.instagram.com/aigassha?igsh=MWIxaDZ6b3Vzc21tNQ%3D%3D&utm_source=qr" class="btn" target="_blank">Instagram</a>
+        <a href="https://vt.tiktok.com/ZS9yBHeDa/" class="btn" target="_blank">TikTok</a>
+    </div>
+
+    <footer>
+        <p>&copy; 2026 Айганым. Все права защищены. Выполнено для ROS 2.</p>
+    </footer>
+</div>
+
+</body>
+</html>
